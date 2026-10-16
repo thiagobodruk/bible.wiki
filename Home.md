@@ -9,6 +9,7 @@ JSON and XML files, ready for apps, verse search, and NLP/AI datasets.
 - **[Data Format](Data-Format)** — exact JSON and XML structure
 - **[Book Abbreviations](Book-Abbreviations)** — the 66 books and their IDs
 - **[Code Examples](Code-Examples)** — Python, JavaScript, `jq`, and SQLite
+- **[Generating SQL](Generating-SQL)** — turn any version into SQL for SQLite, PostgreSQL, or MySQL
 - **[Using with AI and LLMs](Using-with-AI-and-LLMs)** — datasets, RAG, and embeddings
 - **[FAQ](FAQ)** — licensing, incomplete versions, encoding quirks
 - **[Contributing](Contributing)** — report errors or request a version
