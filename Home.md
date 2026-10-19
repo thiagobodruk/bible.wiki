@@ -1,6 +1,6 @@
 # Bible: XML and JSON — Wiki
 
-Welcome! This repository distributes **122 Bible versions in 67 languages** as plain
+Welcome! This repository distributes **141 Bible versions in 85 languages** as plain
 JSON and XML files, ready for apps, verse search, and NLP/AI datasets.
 
 ## Start here
@@ -19,8 +19,8 @@ JSON and XML files, ready for apps, verse search, and NLP/AI datasets.
 | | |
 | --- | --- |
 | Formats | JSON, XML |
-| Versions | 122 |
-| Languages | 67 |
+| Versions | 141 |
+| Languages | 85 |
 | Books per version | 66 |
 | File naming | `<language>_<version>.json` / `.xml` |
 

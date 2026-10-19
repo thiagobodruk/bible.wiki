@@ -4,7 +4,7 @@ Every version is published in two equivalent formats containing the same text.
 
 ## JSON — `json/<language>_<version>.json`
 
-A list of 66 books in canonical order:
+A list of up to 66 books in canonical order (partial editions omit the books they don't contain; see the [FAQ](FAQ)):
 
 ```json
 [

@@ -34,6 +34,6 @@ differently, and a few editions are incomplete.
 
 ## Translation and low-resource work
 
-With 67 languages, including many low-resource ones, the corpus is useful for translation,
+With 85 languages, including many low-resource ones, the corpus is useful for translation,
 language identification, and tokenizer evaluation. Always check each version's license
 before redistributing derived data.

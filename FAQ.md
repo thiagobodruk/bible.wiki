@@ -1,8 +1,10 @@
 # FAQ
 
 **Is every version complete?**
-Almost all have 66 books. Exceptions are called out in the README Notes column (for example
-Russian is missing Esther and Daniel and ships a disclaimer file).
+Most have 66 books. Exceptions are called out in the README Notes column: some are missing
+books (Russian, Dutch and Armenian lack Esther and Daniel), and several are Old Testament only
+(Hebrew, Yiddish, Septuagint) or New Testament only (for example Croatian, Slovak and Sanskrit).
+Partial files simply omit the missing books, so look books up by `abbrev` rather than by position.
 
 **Why do verse counts differ between versions?**
 Translations follow different manuscript traditions and verse divisions. Don't assume
