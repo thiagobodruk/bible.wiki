@@ -6,6 +6,11 @@ books (Russian, Dutch and Armenian lack Esther and Daniel), and several are Old 
 (Hebrew, Yiddish, Septuagint) or New Testament only (for example Croatian, Slovak and Sanskrit).
 Partial files simply omit the missing books, so look books up by `abbrev` rather than by position.
 
+**Why were book names in Portuguese in older releases?**
+That came from the original crawler. Up to v2.3, `name` held the Portuguese name in almost
+every file. From v3.0 it is in the language of each version. If your code depended on the
+Portuguese names, key on `abbrev` instead; see [Data Format](Data-Format#book-names).
+
 **Why do verse counts differ between versions?**
 Translations follow different manuscript traditions and verse divisions. Don't assume
 identical numbering across versions or languages.

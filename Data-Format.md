@@ -22,8 +22,26 @@ A list of up to 66 books in canonical order (partial editions omit the books the
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `abbrev` | string | Book ID, see [Book Abbreviations](Book-Abbreviations) |
-| `name` | string | Book name in the version's language |
+| `name` | string | Book name in the version's language (see [Book names](#book-names)) |
 | `chapters` | array of arrays | One array per chapter; each item is one verse |
+
+### Book names
+
+Since **v3.0**, `name` (JSON) and `n` (XML) hold the book name in the language of each version,
+for example `Genesis` in `en_kjv` and `創世記` in `ja_jniv`. Up to v2.3 almost every file carried
+the Portuguese name, whatever the language of the text.
+
+- Use `abbrev` (the `id` in XML) as the stable key across languages and versions, not the name.
+- [`json/book_names.json`](https://github.com/thiagobodruk/bible/blob/master/json/book_names.json)
+  lists the names of every version: `{ "<version code>": { "<abbrev>": "<name>" } }`.
+- `sa_san-dn` and `fr_apee` keep English book names. Some names are kept exactly as each edition
+  publishes them and may look unusual; see the note in the README.
+
+```python
+import json
+names = json.load(open("json/book_names.json", encoding="utf-8"))
+print(names["ja_jniv"]["gn"], names["en_kjv"]["gn"], names["pt_nvi"]["gn"])  # 創世記 Genesis Gênesis
+```
 
 Chapter and verse numbers are **positions**: chapter *n* is `chapters[n-1]`, verse *m* is
 `chapters[n-1][m-1]`.
