@@ -19,9 +19,16 @@ identical numbering across versions or languages.
 Some traditions divide the book into 3 chapters instead of 4. The Notes column marks these.
 
 **What license applies?**
-The repository code and structure are MIT-licensed. The text of each translation belongs to
-its respective publisher or is in the public domain; check the license of the version you
-plan to redistribute commercially.
+The [MIT License](https://github.com/thiagobodruk/bible/blob/master/LICENSE) covers only the
+structure of the files, the scripts and the formatting work. It does **not** grant any rights
+over the Bible texts themselves.
+
+The text of each version belongs to its authors, publishers or rights holders, who keep all
+rights. Whether you may use it (especially commercially, for redistribution, or in an app)
+depends on the license of each version's owner. Some versions are in the public domain, others
+are protected, and this project has not verified the status of each one. Check the terms of
+every version you use. Rights holders who want a version credited differently or removed can
+[open an issue](https://github.com/thiagobodruk/bible/issues).
 
 **My parser fails on one file.**
 A few JSON files start with a UTF-8 BOM. Read with `utf-8-sig` (Python) or strip `﻿`.

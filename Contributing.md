@@ -15,4 +15,4 @@ Contributions are welcome. The full guide lives in the repository:
 2. 66 books, no empty chapters.
 3. Entry in `json/index.json`.
 4. Row in the README table (sorted by language) and updated counts.
-5. Text licensed for redistribution.
+5. Text licensed for redistribution, or in the public domain. Mention the license or source of the text in the pull request; the MIT License covers only the project's structure and tooling, not the texts.

@@ -36,4 +36,6 @@ differently, and a few editions are incomplete.
 
 With 85 languages, including many low-resource ones, the corpus is useful for translation,
 language identification, and tokenizer evaluation. Always check each version's license
-before redistributing derived data.
+before using the text in a dataset, model, or product, or before redistributing derived data. The
+MIT License of this repository does not cover the Bible texts, which belong to their owners (see
+the [FAQ](FAQ#what-license-applies)).
