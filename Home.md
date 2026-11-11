@@ -13,6 +13,7 @@ JSON and XML files, ready for apps, verse search, and NLP/AI datasets.
 - **[Using with AI and LLMs](Using-with-AI-and-LLMs)** — datasets, RAG, and embeddings
 - **[FAQ](FAQ)** — licensing, incomplete versions, encoding quirks
 - **[Contributing](Contributing)** — report errors or request a version
+- **[License & Copyright](https://github.com/thiagobodruk/bible#what-about-the-license-and-the-copyrights)** — MIT scope, text ownership, takedown policy
 
 ## At a glance
 

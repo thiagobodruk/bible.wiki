@@ -38,4 +38,4 @@ With 85 languages, including many low-resource ones, the corpus is useful for tr
 language identification, and tokenizer evaluation. Always check each version's license
 before using the text in a dataset, model, or product, or before redistributing derived data. The
 MIT License of this repository does not cover the Bible texts, which belong to their owners (see
-the [FAQ](FAQ#what-license-applies)).
+the [FAQ](https://github.com/thiagobodruk/bible#what-about-the-license-and-the-copyrights)).

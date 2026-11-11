@@ -8,5 +8,6 @@
 - [Using with AI and LLMs](Using-with-AI-and-LLMs)
 - [FAQ](FAQ)
 - [Contributing](Contributing)
+- [License & Copyright](https://github.com/thiagobodruk/bible#what-about-the-license-and-the-copyrights)
 
 [⬅ Back to the repository](https://github.com/thiagobodruk/bible)
