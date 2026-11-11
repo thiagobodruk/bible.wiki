@@ -9,6 +9,11 @@ Contributions are welcome. The full guide lives in the repository:
 - [Request a version or language](https://github.com/thiagobodruk/bible/issues/new/choose)
 - [Open a pull request](https://github.com/thiagobodruk/bible/pulls)
 
+## Copyright requests
+
+Rights holders who want a version removed or credited differently should follow the
+[takedown policy](https://github.com/thiagobodruk/bible/blob/master/TAKEDOWN.md).
+
 ## Checklist for a new version
 
 1. JSON **and** XML files in `json/` and `xml/`, named `<language>_<version>`.

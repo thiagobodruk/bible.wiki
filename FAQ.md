@@ -28,7 +28,13 @@ rights. Whether you may use it (especially commercially, for redistribution, or 
 depends on the license of each version's owner. Some versions are in the public domain, others
 are protected, and this project has not verified the status of each one. Check the terms of
 every version you use. Rights holders who want a version credited differently or removed can
-[open an issue](https://github.com/thiagobodruk/bible/issues).
+follow the [takedown policy](https://github.com/thiagobodruk/bible/blob/master/TAKEDOWN.md),
+which accepts requests as a [GitHub issue](https://github.com/thiagobodruk/bible/issues/new?template=takedown-request.yml)
+or through GitHub's DMCA process.
+
+The data is provided "as is", without warranty of any kind, and the maintainer is not responsible
+for how third parties use it. You are solely responsible for complying with the license of each
+version you use.
 
 **My parser fails on one file.**
 A few JSON files start with a UTF-8 BOM. Read with `utf-8-sig` (Python) or strip `﻿`.

@@ -25,7 +25,7 @@ JSON and XML files, ready for apps, verse search, and NLP/AI datasets.
 | File naming | `<language>_<version>.json` / `.xml` |
 
 > **License:** the MIT License covers only the project's structure and tooling. Each Bible text
-> belongs to its owners, and its use may depend on their license. See the [FAQ](FAQ).
+> belongs to its owners, and its use may depend on their license. See the [FAQ](FAQ) and the [takedown policy](https://github.com/thiagobodruk/bible/blob/master/TAKEDOWN.md).
 
 The full list of versions is in the [main README](https://github.com/thiagobodruk/bible#readme)
 and in [`json/index.json`](https://github.com/thiagobodruk/bible/blob/master/json/index.json).
